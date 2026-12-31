@@ -1,0 +1,1 @@
+var e=e=>{let t=t=>`${(t-e*168).toFixed(2)}%`;return e>=1?`none`:`polygon(0% ${t(100)},38% ${t(118)},56% ${t(150)},100% ${t(166)},100% 101%,0% 101%)`};export{e as t};

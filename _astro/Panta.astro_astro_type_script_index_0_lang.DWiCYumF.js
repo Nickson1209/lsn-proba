@@ -1,0 +1,1 @@
+import{t}from"./gsap.B-kaMygS.js";import{r as e}from"./derulare.jcHAujSH.js";if(!e)for(let e of document.querySelectorAll(`[data-panta]`))t.fromTo(e,{scaleY:.12},{scaleY:1,ease:`none`,scrollTrigger:{trigger:e.parentElement,start:`bottom 112%`,end:`bottom 48%`,scrub:.2}});
